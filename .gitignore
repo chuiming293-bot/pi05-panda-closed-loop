@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large model weights, datasets, checkpoints, logs
+models/
+checkpoints/
+datasets/
+raw_demos/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.parquet
+*.log
+*.zip
+*.deb
+
+# Probe / eval temporary outputs
+dualcam_probe/
+eval_out/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,101 @@
+{
+  "episodes": 10,
+  "successes": 9,
+  "success_rate": 0.9,
+  "randomized": true,
+  "criterion": "cube fully inside target, gripper open, on table for 2.0s",
+  "action_steps": 10,
+  "checkpoint": "/mnt/workspace/pi05_panda_lora_dualcam_v2/checkpoints/last/pretrained_model",
+  "results": [
+    {
+      "seed": 200,
+      "success": true,
+      "steps": 175,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5652783900575397, 0.09311359771035302],
+      "target_xy": [0.5326911487198072, -0.22577349261299398],
+      "cube_final_xyz": [0.5447925244184212, -0.23409357665710312, 0.024784489159553835]
+    },
+    {
+      "seed": 201,
+      "success": true,
+      "steps": 157,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5893513621415406, 0.08293066622938833],
+      "target_xy": [0.5739507213817248, -0.19264204852703012],
+      "cube_final_xyz": [0.5776211855717805, -0.17573217283174633, 0.02478448915956559]
+    },
+    {
+      "seed": 202,
+      "success": true,
+      "steps": 154,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.544240124994662, 0.07549247263795272],
+      "target_xy": [0.6034179620218806, -0.18500066553732109],
+      "cube_final_xyz": [0.5940543142604385, -0.1790298223858138, 0.024784489159566957]
+    },
+    {
+      "seed": 203,
+      "success": false,
+      "steps": 220,
+      "max_continuous_hold_seconds": 0.0,
+      "cube_start_xy": [0.5746660134597336, 0.06754464229462884],
+      "target_xy": [0.5378700385121684, -0.22152166084492192],
+      "cube_final_xyz": [0.5375771291323109, 0.04540490788159261, 0.024784489159567612]
+    },
+    {
+      "seed": 204,
+      "success": true,
+      "steps": 157,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5575504564917428, 0.10495800863758126],
+      "target_xy": [0.5856735842975677, -0.22202499753602045],
+      "cube_final_xyz": [0.5779539148454099, -0.20277839018607352, 0.024784489159567647]
+    },
+    {
+      "seed": 205,
+      "success": true,
+      "steps": 143,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5835729930567874, 0.05824482352529437],
+      "target_xy": [0.6040776388644048, -0.22476874411332676],
+      "cube_final_xyz": [0.5993354511989726, -0.21063543549367972, 0.02478448915956728]
+    },
+    {
+      "seed": 206,
+      "success": true,
+      "steps": 148,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5803406586305923, 0.0710749700981893],
+      "target_xy": [0.6197371460350674, -0.2142517998061279],
+      "cube_final_xyz": [0.6050173997437566, -0.18989609320157785, 0.024784489159566582]
+    },
+    {
+      "seed": 207,
+      "success": true,
+      "steps": 157,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5393379620293762, 0.0795858924138331],
+      "target_xy": [0.6095487579218306, -0.19396497436208673],
+      "cube_final_xyz": [0.6085753070563563, -0.20158978906763, 0.024784489159551257]
+    },
+    {
+      "seed": 208,
+      "success": true,
+      "steps": 155,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5867955516493805, 0.09455467030122121],
+      "target_xy": [0.5486858252282667, -0.19618157459384483],
+      "cube_final_xyz": [0.5462332416822115, -0.18883969437765846, 0.024784489159566426]
+    },
+    {
+      "seed": 209,
+      "success": true,
+      "steps": 165,
+      "max_continuous_hold_seconds": 2.0,
+      "cube_start_xy": [0.5399531498828678, 0.08670666729292645],
+      "target_xy": [0.5917884742503001, -0.23912895957219468],
+      "cube_final_xyz": [0.5769701613406281, -0.2222539372007468, 0.024784489159566887]
+    }
+  ]
+}

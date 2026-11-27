@@ -1,0 +1,10 @@
+# Verified on Linux (Ubuntu 22.04, Python 3.12, CUDA 12.6, NVIDIA A10 24GB)
+# Install PyTorch CUDA 12.6 wheel first:
+#   pip install torch==2.14.1+cu126 torchvision==0.29.1+cu126 --index-url https://download.pytorch.org/whl/cu126
+#   pip install torchcodec==0.17.0 --index-url https://download.pytorch.org/whl/cpu
+lerobot[training,pi,peft]==0.7.0
+mujoco==3.3.7
+numpy
+pillow
+imageio-ffmpeg
+modelscope
